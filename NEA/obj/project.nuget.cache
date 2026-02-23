@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "H35xs3of6MaHSBYNGJRhPQhTENNQMyhA8bMLkZO55Q5rqgDNjMmDdbWNptoweOUwJQy6q/qYSLtH3QVdsa5ZiA==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\lhowi\\Documents\\Placement Programming\\Dungeon Crawler\\NEA\\NEA.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\lhowi\\.nuget\\packages\\sayers.sdl2.core\\1.0.11\\sayers.sdl2.core.1.0.11.nupkg.sha512"
+  ],
+  "logs": []
+}

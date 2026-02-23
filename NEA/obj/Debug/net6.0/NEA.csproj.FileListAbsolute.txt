@@ -1,0 +1,66 @@
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\bin\Debug\net6.0\libFLAC-8.dll
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\bin\Debug\net6.0\libjpeg-9.dll
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\bin\Debug\net6.0\libmodplug-1.dll
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\bin\Debug\net6.0\libmpg123-0.dll
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\bin\Debug\net6.0\libogg-0.dll
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\bin\Debug\net6.0\libopus-0.dll
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\bin\Debug\net6.0\libopusfile-0.dll
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\bin\Debug\net6.0\libpng16-16.dll
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\bin\Debug\net6.0\libtiff-5.dll
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\bin\Debug\net6.0\libvorbis-0.dll
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\bin\Debug\net6.0\libwebp-7.dll
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\bin\Debug\net6.0\SDL2.dll
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\bin\Debug\net6.0\SDL2_image.dll
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\bin\Debug\net6.0\SDL2_mixer.dll
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\bin\Debug\net6.0\SDL2_ttf.dll
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\bin\Debug\net6.0\zlib1.dll
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\bin\Debug\net6.0\NEA.exe
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\bin\Debug\net6.0\NEA.deps.json
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\bin\Debug\net6.0\NEA.runtimeconfig.json
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\bin\Debug\net6.0\NEA.dll
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\bin\Debug\net6.0\NEA.pdb
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\bin\Debug\net6.0\Sayers.SDL2.Core.dll
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\obj\Debug\net6.0\NEA.csproj.AssemblyReference.cache
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\obj\Debug\net6.0\NEA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\obj\Debug\net6.0\NEA.AssemblyInfoInputs.cache
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\obj\Debug\net6.0\NEA.AssemblyInfo.cs
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\obj\Debug\net6.0\NEA.csproj.CoreCompileInputs.cache
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\obj\Debug\net6.0\NEA.csproj.CopyComplete
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\obj\Debug\net6.0\NEA.dll
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\obj\Debug\net6.0\refint\NEA.dll
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\obj\Debug\net6.0\NEA.pdb
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\obj\Debug\net6.0\NEA.genruntimeconfig.cache
+C:\Users\lhowi\Documents\Barton Programming\NEA\NEA\obj\Debug\net6.0\ref\NEA.dll
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\bin\Debug\net6.0\libFLAC-8.dll
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\bin\Debug\net6.0\libjpeg-9.dll
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\bin\Debug\net6.0\libmodplug-1.dll
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\bin\Debug\net6.0\libmpg123-0.dll
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\bin\Debug\net6.0\libogg-0.dll
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\bin\Debug\net6.0\libopus-0.dll
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\bin\Debug\net6.0\libopusfile-0.dll
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\bin\Debug\net6.0\libpng16-16.dll
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\bin\Debug\net6.0\libtiff-5.dll
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\bin\Debug\net6.0\libvorbis-0.dll
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\bin\Debug\net6.0\libwebp-7.dll
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\bin\Debug\net6.0\SDL2.dll
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\bin\Debug\net6.0\SDL2_image.dll
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\bin\Debug\net6.0\SDL2_mixer.dll
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\bin\Debug\net6.0\SDL2_ttf.dll
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\bin\Debug\net6.0\zlib1.dll
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\bin\Debug\net6.0\NEA.exe
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\bin\Debug\net6.0\NEA.deps.json
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\bin\Debug\net6.0\NEA.runtimeconfig.json
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\bin\Debug\net6.0\NEA.dll
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\bin\Debug\net6.0\NEA.pdb
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\bin\Debug\net6.0\Sayers.SDL2.Core.dll
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\obj\Debug\net6.0\NEA.csproj.AssemblyReference.cache
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\obj\Debug\net6.0\NEA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\obj\Debug\net6.0\NEA.AssemblyInfoInputs.cache
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\obj\Debug\net6.0\NEA.AssemblyInfo.cs
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\obj\Debug\net6.0\NEA.csproj.CoreCompileInputs.cache
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\obj\Debug\net6.0\NEA.csproj.CopyComplete
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\obj\Debug\net6.0\NEA.dll
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\obj\Debug\net6.0\refint\NEA.dll
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\obj\Debug\net6.0\NEA.pdb
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\obj\Debug\net6.0\NEA.genruntimeconfig.cache
+C:\Users\lhowi\Documents\Placement Programming\Dungeon Crawler\NEA\obj\Debug\net6.0\ref\NEA.dll
